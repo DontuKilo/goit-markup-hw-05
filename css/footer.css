@@ -62,3 +62,70 @@
 .footer-icon-base:focus {
   background-color: #31d0aa;
 }
+.subscribe-section {
+  margin-left: 83px;
+}
+.subscribe-text {
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: #fff;
+}
+.e-mail-section {
+  margin: 0;
+  border: none;
+  padding: 0;
+}
+.form-footer {
+  display: flex;
+  gap: 24px;
+  align-items: flex-end;
+}
+.e-mail-text {
+  border: 1px solid #fff;
+  border-radius: 4px;
+  padding: 8px 16px;
+  display: flex;
+  margin-top: 16px;
+  width: 264px;
+  height: 40px;
+  background-color: transparent;
+  color: #fff;
+}
+.e-mail-text::placeholder {
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.16667;
+  letter-spacing: 0.04em;
+  color: #fff;
+}
+.submit-button {
+  border-radius: 4px;
+  border: none;
+  padding: 8px 24px;
+  width: 165px;
+  height: 40px;
+  max-width: 165px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  color: #fff;
+  background-color: #4d5ae5;
+  cursor: pointer;
+  transition:
+    background-color,
+    250ms cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+.submit-button:hover,
+.submit-button:focus {
+  background-color: #404bbf;
+}
