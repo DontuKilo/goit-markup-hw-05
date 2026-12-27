@@ -107,7 +107,7 @@
   transform: translateY(-50%);
   color: #2e2f42;
   fill: currentColor;
-  left: 19px;
+  left: 16px;
   transition: color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 .forms-displays:hover + .svg-footer-forms,
@@ -131,7 +131,7 @@
   font-weight: 400;
   font-size: 12px;
   line-height: 1.17;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.04em;
   color: #434455;
   transition: border-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
