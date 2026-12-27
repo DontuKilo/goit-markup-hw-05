@@ -525,16 +525,17 @@
           </ul>
         </div>
         <div class="subscribe-section">
+          <p class="subscribe-text">Subscribe</p>
           <form class="form-footer">
             <fieldset class="e-mail-section">
-              <label class="subscribe-text"
-                >Subscribe<input
-                  class="e-mail-text"
-                  type="email"
-                  name="mail"
-                  placeholder="E-mail"
-                  required
-              /></label>
+              <input
+                aria-label="E-mail"
+                class="e-mail-text"
+                type="email"
+                name="mail"
+                placeholder="E-mail"
+                required
+              />
             </fieldset>
             <button class="submit-button" type="submit">
               Subscribe
@@ -547,7 +548,7 @@
       </div>
     </footer>
 
-    <div id="modal" class="modal-overlay in-open">
+    <div id="modal" class="modal-overlay">
       <div class="modal">
         <button class="svg-close" type="button">
           <svg width="8" height="8">
@@ -584,7 +585,7 @@
                 <use href="./images/icons.svg#phone"></use>
               </svg>
             </div>
-            <label for="tel" class="form-text-label">Email</label>
+            <label for="email" class="form-text-label">Email</label>
             <div class="svg-person-relative">
               <input
                 id="email"
@@ -617,8 +618,8 @@
               <label class="form-text-label-checkbox" for="checkbox">
                 <span
                   ><span class="check-box">
-                    <svg class="check-box-svg" width="16" height="16">
-                      <use href="./images/icons.svg#Property1Checked" />
+                    <svg class="check-box-svg" width="10" height="8">
+                      <use href="./images/icons.svg#check-mark" />
                     </svg>
                   </span>
                 </span>
